@@ -1,0 +1,116 @@
+:root {
+  --zc-blue: #1e3a8a;
+  --zc-yellow: #facc15;
+  --zc-black: #000000;
+  --zc-dark: #0b1020;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  background: radial-gradient(circle at top left, #1d4ed8 0, #020617 50%, #000000 100%);
+  color: #f9fafb;
+}
+
+.zc-navbar {
+  background: linear-gradient(90deg, var(--zc-black), var(--zc-blue));
+}
+
+.zc-footer {
+  background: #020617;
+  color: #e5e7eb;
+  border-top: 1px solid rgba(148,163,184,0.4);
+}
+
+.zc-footer-icons a {
+  color: #e5e7eb;
+  margin-left: 10px;
+  font-size: 1.2rem;
+}
+
+.zc-footer-icons a:hover {
+  color: var(--zc-yellow);
+}
+
+.zc-title {
+  color: var(--zc-yellow);
+}
+
+.zc-hero-icon {
+  font-size: 6rem;
+  color: var(--zc-yellow);
+  text-shadow: 0 0 20px rgba(250,204,21,0.7);
+}
+
+.zc-btn-primary {
+  background: linear-gradient(135deg, var(--zc-yellow), #fbbf24);
+  border: none;
+  color: #000;
+  font-weight: 600;
+}
+
+.zc-btn-primary:hover {
+  background: linear-gradient(135deg, #fde68a, var(--zc-yellow));
+  color: #000;
+}
+
+.zc-btn-outline {
+  border-color: rgba(249, 250, 251, 0.7);
+  color: #e5e7eb;
+}
+
+.zc-btn-outline:hover {
+  background-color: rgba(15,23,42,0.8);
+  color: var(--zc-yellow);
+}
+
+.zc-card-product {
+  border: none;
+  background: rgba(15,23,42,0.92);
+  color: #e5e7eb;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.35);
+}
+
+.zc-card-product img {
+  height: 180px;
+  object-fit: cover;
+}
+
+.zc-card-product .card-title {
+  color: #f9fafb;
+}
+
+.zc-badge-category {
+  background: rgba(37,99,235,0.2);
+  color: #bfdbfe;
+  border-radius: 999px;
+  padding: 0.25rem 0.75rem;
+  font-size: 0.75rem;
+}
+
+.zc-card-summary {
+  border: 1px solid rgba(148,163,184,0.5);
+  background: rgba(15,23,42,0.92);
+  color: #e5e7eb;
+}
+
+.card, .form-control, .form-select, .btn {
+  border-radius: 0.75rem;
+}
+
+.form-control, .form-select {
+  background-color: rgba(15,23,42,0.9);
+  border-color: rgba(148,163,184,0.7);
+  color: #e5e7eb;
+}
+
+.form-control:focus, .form-select:focus {
+  border-color: var(--zc-yellow);
+  box-shadow: 0 0 0 0.2rem rgba(250,204,21,0.35);
+}
+
+hr {
+  border-color: rgba(148,163,184,0.4);
+}
